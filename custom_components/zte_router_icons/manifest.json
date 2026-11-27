@@ -1,0 +1,13 @@
+{
+  "domain": "zte_router_icons",
+  "name": "ZTE Router Icons",
+  "codeowners": ["@szupi-ipuzs"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend"],
+  "documentation": "https://github.com/szupi-ipuzs/ha_zte_router_icons",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/szupi-ipuzs/ha_zte_router_icons/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
