@@ -50,6 +50,7 @@ You can use these in automations, for example to get notified when `sensor.zte_r
 - The router's HTTPS uses a self-signed certificate and old ciphers only (`AES256-GCM-SHA384`). The integration accepts both, for this router only.
 - It polls every 10 s (the login page polls every 3 s).
 - The icon images in `icons/` were downloaded from the router (`/pub/images/`).
+- The integration logo in `brand/` is the ZTE logo from the router's login page (`/pub/images/login-zte.png`), trimmed and scaled. Recent Home Assistant versions (checked on 2026.10) show it automatically; older ones show a placeholder.
 
 ## Releasing a new version
 
